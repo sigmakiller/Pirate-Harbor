@@ -12,7 +12,7 @@
 
 # 1. Executive Summary
 
-Atlas Launcher is a modern desktop application that automatically discovers PC games installed across all local drives, regardless of their source. It provides a unified game library, playtime tracking, achievement management, completion statistics, cloud synchronization, and social profiles.
+Pirate Harbor is a modern desktop application that automatically discovers PC games installed across all local drives, regardless of their source. It provides a unified game library, playtime tracking, achievement management, completion statistics, cloud synchronization, and social profiles.
 
 Unlike traditional launchers that only support games purchased through their own platform, Atlas Launcher focuses on managing locally installed games while preserving user progress and achievements independently of the original distribution platform.
 
